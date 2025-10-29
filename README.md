@@ -13,5 +13,5 @@ Bu proje, Vosk açık kaynaklı konuşma tanıma kütüphanesi ve NAudio ses iş
 ## DEVELOPER
 Merve Özcan 
 ## İLETİŞİM 
-E-posta: email@example.com
+E-posta: email@example.com  
 GitHub Issues: Proje Issues
